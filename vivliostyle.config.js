@@ -34,6 +34,8 @@ const def = {
 
     // 第二部 Vivliostyleについて
     "part-tips.md",
+	"chap-yumechi-1.md",
+	"chap-yumechi-2.md",
 	"chap-placeholder.md",
 
     // 後書き
